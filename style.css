@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(180deg, #6d0b2d, #1b0a59);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box {
+  width: 600px;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 25px;
+  border-radius: 16px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.newitem {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 15px;
+  outline: none;
+}
+
+button.click {
+  padding: 12px 22px;
+  background: #000;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button.click:hover {
+  background: #222;
+}
+
+#tag {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.task {
+  background: rgba(255, 255, 255, 0.3);
+  padding: 8px 14px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: white;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 2px 8px rgba(215, 195, 195, 0.25);
+}
+
+.task i {
+  cursor: default;
+  font-size: 18px;
+  color: rgb(114, 84, 84);
+  transition: 0.2s;
+}
+
+.task i:hover {
+  color: #ff4b4b;
+}
